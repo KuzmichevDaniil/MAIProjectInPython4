@@ -1,6 +1,6 @@
 from .errors import IncorrectTypePassed
 
-def insertion(lst):
+def insertion(lst: list) -> list:
   if not isinstance(lst, list):
     raise IncorrectTypePassed
   
@@ -18,7 +18,7 @@ def insertion(lst):
   return res
 
     
-def quick(lst):
+def quick(lst: list) -> list:
   if not isinstance(lst, list):
     raise IncorrectTypePassed
   

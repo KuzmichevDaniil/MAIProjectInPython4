@@ -1,6 +1,6 @@
 from .errors import IncorrectTypePassed, NegativeNumber
 
-def stair_iter(n):
+def stair_iter(n: int) -> int:
   if not isinstance(n, int) or isinstance(n, bool):
     raise IncorrectTypePassed
   if n < 0:
@@ -13,17 +13,17 @@ def stair_iter(n):
   return curr
 
 
-def stair_recur(n):
-  if not(isinstance(n, int)) or isinstance(n, float):
+def stair_recur(n: int) -> int:
+  if not(isinstance(n, int)) or isinstance(n, bool):
     raise IncorrectTypePassed
   if n < 0:
     raise NegativeNumber
   
   res = {0: 1, 1: 1}
   
-  def cnt(key):
+  def cnt(key: int) -> int:
     if key not in res.keys():
-      res[key] = stair_recur(n-1) + stair_recur(n-2)
+      res[key] = cnt(key - 1) + cnt(key - 2)
       
     return res[key]
   
