@@ -2,7 +2,7 @@ from .errors import IncorrectTypePassed
 
 def insertion(lst: list) -> list:
   if not isinstance(lst, list):
-    raise IncorrectTypePassed
+    raise IncorrectTypePassed(lst)
   
   res = lst.copy()
   
@@ -20,7 +20,7 @@ def insertion(lst: list) -> list:
     
 def quick(lst: list) -> list:
   if not isinstance(lst, list):
-    raise IncorrectTypePassed
+    raise IncorrectTypePassed(lst)
   
   if len(lst) <= 1:
     return lst.copy()

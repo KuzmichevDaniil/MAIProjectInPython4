@@ -2,7 +2,7 @@ from .errors import IncorrectTypePassed, NegativeNumber
 
 def stair_iter(n: int) -> int:
   if not isinstance(n, int) or isinstance(n, bool):
-    raise IncorrectTypePassed
+    raise IncorrectTypePassed(n)
   if n < 0:
     raise NegativeNumber
   
@@ -15,7 +15,7 @@ def stair_iter(n: int) -> int:
 
 def stair_recur(n: int) -> int:
   if not(isinstance(n, int)) or isinstance(n, bool):
-    raise IncorrectTypePassed
+    raise IncorrectTypePassed(n)
   if n < 0:
     raise NegativeNumber
   

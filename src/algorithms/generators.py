@@ -4,7 +4,7 @@ from .errors import IncorrectTypePassed, NegativeNumber
 
 def valid_generator(size: int) -> None:
   if not isinstance(size, int) or isinstance(size, bool):
-    raise IncorrectTypePassed
+    raise IncorrectTypePassed(size)
   
   if size < 0:
     raise NegativeNumber
