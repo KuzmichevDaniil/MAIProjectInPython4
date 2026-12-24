@@ -7,7 +7,6 @@ __pycache__/
 *.so
 
 # files
-*.csv
 *.jsonl
 *.json
 
